@@ -1,0 +1,3 @@
+Zami is Learning python today
+He is learning file handling in Python
+Zami has complete write and read mode in python file handling
